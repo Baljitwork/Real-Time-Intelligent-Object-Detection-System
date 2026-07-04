@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Generated Outputs (Keep folder structure using .gitkeep)
+outputs/images/*
+!outputs/images/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/screenshots/*
+!outputs/screenshots/.gitkeep
+outputs/videos/*
+!outputs/videos/.gitkeep
+
+# Models (Ignore large weights, keep folder)
+models/*.pt
+models/*.pth
+models/*.onnx
+!models/.gitkeep
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
