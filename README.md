@@ -120,7 +120,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
-- **Baljit** - AI Software Engineer
+- **Baljit Singh ** - Software Engineer
 
 ## Acknowledgements
 
